@@ -4,6 +4,7 @@ Functions may be defined inside the `functions` array of a JSON file:
 ```json
 {
   "name": "Add",
+  "type": "int",
   "params": [
     {"name": "a", "type": "int"},
     {"name": "b", "type": "int", "default": 10}
@@ -13,11 +14,13 @@ Functions may be defined inside the `functions` array of a JSON file:
   ],
   "body": [
     ...
+    {"return": "result"}
   ]
 }
 ```
 
 - `name` - The function name. The full name will be `Namespace.FunctionName`
+- `type (optional)` - The type of the function. If not defined, the function will be void. A return value is expected from typed functions
 - `params` - The list of parameters the function accepts
 - `locals` - List of local variables used inside the function
 - `body` - Array of statements to execute
@@ -57,4 +60,4 @@ Function calls use named arguments passed as a JSON object:
 }
 ```
 
-You MUST explicitly name parameters when passing them through; the order does not matter as long as they are provided.
+You MUST explicitly name parameters when passing them through; the order does not matter as long as they are provided. Attempting to use functions that are void in expressions will result in a compile time error.
