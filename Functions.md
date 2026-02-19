@@ -40,3 +40,21 @@ A function can return a value using the `return` statement:
 ```json
 { "return": { "add": ["a", "b"] } }
 ```
+
+***
+
+## Calling functions
+
+Function calls use named arguments passed as a JSON object:
+
+```json
+{
+  "call": {
+    "namespace": "Math",
+    "function": "Add",
+    "args": {"a": 3, "b": 4}
+  }
+}
+```
+
+You MUST explicitly name parameters when passing them through; the order does not matter as long as they are provided.
