@@ -7,7 +7,7 @@ File Main.json
   "functions": [
     {
       "name": "main",
-      "params": [],
+      "params": [{"name": "arguments", "type": "string[]"}],
       "locals": [
         {"name": "nums", "type": "int[]"},
         {"name": "i", "type": "int"},
@@ -28,6 +28,7 @@ File Main.Helper.json:
   "functions": [
     {
       "name": "LoopAdd",
+      "type": "int",
       "params": [{"name": "iterations", "type": "int", "default": 10}, {"name": "toAdd", "type": "int", "default": 1}],
       "locals": [
         {"name": "nums", "type": "int[]"},
