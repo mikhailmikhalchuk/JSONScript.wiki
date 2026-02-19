@@ -35,6 +35,13 @@ The `value` can be any expression:
 { "length": "x" }
 ```
 
+### get - get an array item at a specified index
+
+```json
+{ "get": {"array": "nums", "at": 0} }
+{ "get": {"array": "nums", "at": "i"} }
+```
+
 ***
 
 
