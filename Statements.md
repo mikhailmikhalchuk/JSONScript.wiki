@@ -29,6 +29,11 @@ The `value` can be any expression:
 { "return": {"add": ["a", "b"]} }
 ```
 
+### length - get the length of an array
+
+```json
+{ "length": "x" }
+```
 
 ***
 
